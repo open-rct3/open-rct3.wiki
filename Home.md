@@ -1,3 +1,23 @@
 Welcome to the OpenRCT3 wiki!
 
 - [Roadmap](https://github.com/open-rct3/open-rct3/wiki/Roadmap)
+
+## Resources
+
+- https://www.pcgamingwiki.com/wiki/RollerCoaster_Tycoon_3
+- https://belgabor.vodhin.org/
+  - [RCT3 CS Importer](https://belgabor.vodhin.org/importer/index.html)
+  - [Scenery Creation Software](https://belgabor.vodhin.org/software)
+  - [Custom Scenery Facts & Figures](https://belgabor.vodhin.org/facts/index.html)
+
+### Prior Art
+
+- [OpenRCT2](https://openrct2.io)
+  - [Wiki](https://github.com/OpenRCT2/OpenRCT2/wiki)
+  - [Forum](https://forums.openrct2.org)
+- [FreeRCT](https://freerct.blogspot.com)
+
+### Other
+
+- https://www.reddit.com/r/rct/comments/a7x28d/found_a_few_rct3_codes_that_havent_been_found
+- https://flighttoatlantis.net/FAQOptionstxtFlags.html
