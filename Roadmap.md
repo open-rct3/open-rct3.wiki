@@ -1,4 +1,4 @@
-# Phase 1 (Prototyping & Engine Scaffolding)
+# [Phase 1](https://github.com/open-rct3/open-rct3/milestone/1) (Prototyping & Engine Scaffolding)
 
 1. Port [libOVL](https://github.com/chances/rct3-importer/tree/svn/trunk/RCT3%20Importer/src/libOVL) to [D](https://dlang.org/).
 2. Render a flat, empty park with minimal UI using [WebGPU](https://chances.github.io/wgpu-d)
@@ -11,7 +11,7 @@
 8. Render tracked rides
 9. [Iterate](https://www.javatpoint.com/software-engineering-iterative-model)!
 
-# Phase 2 (Gameplay)
+# [Phase 2](https://github.com/open-rct3/open-rct3/milestone/2) (Gameplay)
 
 1. Base game affordances, then
 2. Soaked
@@ -19,6 +19,10 @@
 
 Additional features _TBD_.
 
-# Phase 3 (Plugins)
+# [Phase 3](https://github.com/open-rct3/open-rct3/milestone/3) (Plugins)
 
 Design and features _TBD_.
+
+# [Distant Future](https://github.com/open-rct3/open-rct3/milestone/4) (Open Graphics)
+
+Design, model, and render assets such that RCT3 is not required.
