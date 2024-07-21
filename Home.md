@@ -8,6 +8,7 @@ Welcome to the OpenRCT3 wiki!
   - [Frontier Developments](https://www.frontier.co.uk/our-games/our-gameography/#rollercoastertycoon3)
   - [Wikipedia](https://en.wikipedia.org/wiki/RollerCoaster_Tycoon_3)
   - [PCGamingWiki](https://www.pcgamingwiki.com/wiki/RollerCoaster_Tycoon_3)
+  - [SteamDB](https://steamdb.info/app/1368820)
 - https://belgabor.vodhin.org/
   - [RCT3 CS Importer](https://belgabor.vodhin.org/importer/index.html)
   - [Scenery Creation Software](https://belgabor.vodhin.org/software)
