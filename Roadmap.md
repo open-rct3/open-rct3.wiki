@@ -13,6 +13,8 @@
 
 # [Phase 2](https://github.com/open-rct3/open-rct3/milestone/2) (Gameplay)
 
+In tandem with the below priorities, additional R&D shall take place to reverse engineer more of the unknown properties of the OVL format.
+
 1. Base game affordances, then
 2. Soaked
 3. Wild
