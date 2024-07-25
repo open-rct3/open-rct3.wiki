@@ -1,6 +1,6 @@
 # [Phase 1](https://github.com/open-rct3/open-rct3/milestone/1) (Prototyping & Engine Scaffolding)
 
-1. Port [libOVL](https://github.com/chances/rct3-importer/tree/svn/trunk/RCT3%20Importer/src/libOVL) to [D](https://dlang.org/).
+1. Port [libOVL](https://github.com/chances/rct3-importer/tree/svn/trunk/RCT3%20Importer/src/libOVL) to [D](https://dlang.org/) ([#3](https://github.com/open-rct3/open-rct3/issues/3)).
 2. Render a flat, empty park with minimal UI using [WebGPU](https://chances.github.io/wgpu-d)
 3. Render paths
 4. Render fluctuating terrain
