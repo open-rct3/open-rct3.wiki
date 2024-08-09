@@ -13,6 +13,10 @@ Welcome to the OpenRCT3 wiki!
   - [RCT3 CS Importer](https://belgabor.vodhin.org/importer/index.html)
   - [Scenery Creation Software](https://belgabor.vodhin.org/software)
   - [Custom Scenery Facts & Figures](https://belgabor.vodhin.org/facts/index.html)
+- [Flight to Atlantis](https://flighttoatlantis.net/FAQTheImporter.html)
+
+    Important archive of RCT3's history.
+  - [FAQ: The Importer](https://flighttoatlantis.net/FAQTheImporter.html)
 
 ### Prior Art
 
