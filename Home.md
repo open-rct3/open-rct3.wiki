@@ -18,6 +18,7 @@ Welcome to the OpenRCT3 wiki!
 
     Important archive of RCT3's history.
   - [FAQ: The Importer](https://flighttoatlantis.net/FAQTheImporter.html)
+- [Designamatic 4000](https://www.designamatic.com/RCT3-Home.html)
 
 ### Prior Art
 
