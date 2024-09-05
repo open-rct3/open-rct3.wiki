@@ -22,6 +22,10 @@ Welcome to the OpenRCT3 wiki!
 
 ### Prior Art
 
+- [RollerCoaster Tycoon](https://tsdr.uspto.gov/#caseNumber=75595749&caseSearchType=US_APPLICATION&caseType=DEFAULT&searchType=statusSearch) Trademark
+
+   > RollerCoaster Tycoon is a registered trademark of Chris Sawyer. 
+
 - [OpenRCT2](https://openrct2.io)
   - [Wiki](https://github.com/OpenRCT2/OpenRCT2/wiki)
   - [Forum](https://forums.openrct2.org)
