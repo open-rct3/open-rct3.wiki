@@ -10,10 +10,11 @@ Welcome to the OpenRCT3 wiki!
   - [PCGamingWiki](https://www.pcgamingwiki.com/wiki/RollerCoaster_Tycoon_3)
   - [SteamDB](https://steamdb.info/app/1368820)
 - [Cobra Tools](https://github.com/OpenNaja/cobra-tools) - A suite of GUI tools for extracting and modifying OVL and OVS archives, as well as editing the associated file formats
-- https://belgabor.vodhin.org/
+- https://belgabor.vodhin.org
   - [RCT3 CS Importer](https://belgabor.vodhin.org/importer/index.html)
   - [Scenery Creation Software](https://belgabor.vodhin.org/software)
   - [Custom Scenery Facts & Figures](https://belgabor.vodhin.org/facts/index.html)
+- [RollerCoaster Tycoon Technical Information Depot - file formats and more for programmer/hacker fans](https://freerct.github.io/RCTTechDepot-Archive)
 - [Flight to Atlantis](https://flighttoatlantis.net/FAQTheImporter.html)
 
     Important archive of RCT3's history.
