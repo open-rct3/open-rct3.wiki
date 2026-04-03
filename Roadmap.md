@@ -1,7 +1,7 @@
 # [Phase 1](https://github.com/open-rct3/open-rct3/milestone/1) (Design, Prototyping, and Engine Scaffolding)
 
 1. Port [libOVL](https://github.com/chances/rct3-importer/tree/svn/trunk/RCT3%20Importer/src/libOVL) to C# ([#3](https://github.com/open-rct3/open-rct3/issues/3))
-2. Render a flat, empty park with minimal UI using OpenGL, see #4
+2. Render a flat, empty park with minimal UI using OpenGL, see [#4](https://github.com/open-rct3/open-rct3/issues/4)
 3. Render paths
 4. Render fluctuating terrain
 5. Render GUI using the [Web Platform](https://ultralig.ht)
