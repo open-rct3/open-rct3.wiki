@@ -4,22 +4,23 @@ Welcome to the OpenRCT3 wiki!
 
 ## Resources
 
-- RollcerCoaster Tycoon 3
+- RollerCoaster Tycoon 3
   - [Frontier Developments](https://www.frontier.co.uk/our-games/our-gameography/#rollercoastertycoon3)
   - [Wikipedia](https://en.wikipedia.org/wiki/RollerCoaster_Tycoon_3)
   - [PCGamingWiki](https://www.pcgamingwiki.com/wiki/RollerCoaster_Tycoon_3)
   - [SteamDB](https://steamdb.info/app/1368820)
-- [Cobra Tools](https://github.com/OpenNaja/cobra-tools) - A suite of GUI tools for extracting and modifying OVL and OVS archives, as well as editing the associated file formats
+- [RCT3 CS Importer](https://github.com/chances/rct3-importer) - Also includes sources for libOVL, the OG Dumper, etc.
+- [OVLExtractor-3](https://github.com/EnzoDeg40/OVLExtractor-3) - Fork of Joeywp's, of ParkCleanup fame, OVLExtractor-2
 - https://belgabor.vodhin.org
   - [RCT3 CS Importer](https://belgabor.vodhin.org/importer/index.html)
   - [Scenery Creation Software](https://belgabor.vodhin.org/software)
   - [Custom Scenery Facts & Figures](https://belgabor.vodhin.org/facts/index.html)
 - [RollerCoaster Tycoon Technical Information Depot - file formats and more for programmer/hacker fans](https://freerct.github.io/RCTTechDepot-Archive)
-- [Flight to Atlantis](https://flighttoatlantis.net/FAQTheImporter.html)
+- [Flight to Atlantis](https://flighttoatlantis.net) - Important archive of RCT3's history.
 
-    Important archive of RCT3's history.
   - [FAQ: The Importer](https://flighttoatlantis.net/FAQTheImporter.html)
 - [Designamatic 4000](https://www.designamatic.com/RCT3-Home.html)
+- [Cobra Tools](https://github.com/OpenNaja/cobra-tools) - A suite of GUI tools for extracting and modifying modern (Planet Coaster and newer) OVL and OVS archives
 
 ### Prior Art
 
