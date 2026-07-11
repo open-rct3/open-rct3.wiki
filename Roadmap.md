@@ -1,15 +1,16 @@
 # [Phase 1](https://github.com/open-rct3/open-rct3/milestone/1) (Design, Prototyping, and Engine Scaffolding)
 
-1. Port [libOVL](https://github.com/chances/rct3-importer/tree/svn/trunk/RCT3%20Importer/src/libOVL) to C# ([#3](https://github.com/open-rct3/open-rct3/issues/3))
-2. Render a flat, empty park with minimal UI using OpenGL ([#4](https://github.com/open-rct3/open-rct3/issues/4))
-3. Render paths
-4. Render fluctuating terrain
-5. Render GUI using the [Web Platform](https://ultralig.ht)
-6. Render built-in static (unanimated) scenery items
-7. Render built-in animated scenery items
-8. Render flat rides
-9. Render tracked rides
-10. [Iterate](https://en.wikipedia.org/wiki/Iterative_and_incremental_development)!
+1. [x] Port [libOVL](https://github.com/chances/rct3-importer/tree/svn/trunk/RCT3%20Importer/src/libOVL) to C# ([#3](https://github.com/open-rct3/open-rct3/issues/3))
+2. [x] Render a flat, empty park with minimal UI using OpenGL ([#4](https://github.com/open-rct3/open-rct3/issues/4))
+3. [ ] Render paths
+4. [ ] Render fluctuating terrain
+5. [ ] Render GUI using the [Web Platform](https://ultralig.ht)
+6. [ ] Render built-in static (unanimated) scenery items
+7. [ ] Render built-in animated scenery items
+8. [ ] Render flat rides
+9. [ ] Render tracked rides
+
+Then [iterate](https://en.wikipedia.org/wiki/Iterative_and_incremental_development)!
 
 # [Phase 2](https://github.com/open-rct3/open-rct3/milestone/2) (Gameplay)
 
