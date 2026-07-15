@@ -7,8 +7,9 @@
 5. [ ] Render GUI using the [Web Platform](https://ultralig.ht)
 6. [ ] Render built-in static (inanimate) scenery items
 7. [ ] Render built-in animated scenery items
-8. [ ] Render flat rides
-9. [ ] Render tracked rides
+8. [ ] Play sound effects and music
+9. [ ] Render flat rides
+10. [ ] Render tracked rides
 
 Then [iterate](https://en.wikipedia.org/wiki/Iterative_and_incremental_development)!
 
