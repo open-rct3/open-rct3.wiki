@@ -2,10 +2,10 @@
 
 1. [x] Port [libOVL](https://github.com/chances/rct3-importer/tree/svn/trunk/RCT3%20Importer/src/libOVL) to C# ([#3](https://github.com/open-rct3/open-rct3/issues/3))
 2. [x] Render a flat, empty park with minimal UI using OpenGL ([#4](https://github.com/open-rct3/open-rct3/issues/4))
-3. [ ] Render paths
-4. [ ] Render fluctuating terrain
+3. [ ] Render fluctuating terrain
+4. [ ] Render paths
 5. [ ] Render GUI using the [Web Platform](https://ultralig.ht)
-6. [ ] Render built-in static (unanimated) scenery items
+6. [ ] Render built-in static (inanimate) scenery items
 7. [ ] Render built-in animated scenery items
 8. [ ] Render flat rides
 9. [ ] Render tracked rides
